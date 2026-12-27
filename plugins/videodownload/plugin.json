@@ -1,0 +1,9 @@
+{
+  "pluginId": "videodownload",
+  "pluginVersion": "0.2.0",
+  "title": "离线下载",
+  "description": "按线路和画质自动解析选集，支持直链与未加密 HLS 点播、断点续传和本地播放。",
+  "requires": ["ui"],
+  "capabilities": ["video.download", "video.episodes", "video.files", "video.source-detection"],
+  "abis": ["arm64-v8a", "armeabi-v7a"]
+}
