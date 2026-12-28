@@ -1,0 +1,9 @@
+dependencies {
+    // Supply the SDK's networking libraries to dev-host and JVM tests even without webpages.
+    runtimeOnly 'com.squareup.okhttp3:okhttp:3.12.11'
+    runtimeOnly 'com.squareup.okio:okio:3.18.1'
+    testRuntimeOnly rootProject.fileTree('sdk/libs') {
+        include '*coroutines-core*.jar'
+    }
+    testImplementation 'org.json:json:20160810'
+}

@@ -1,0 +1,9 @@
+{
+  "pluginId": "videodownload",
+  "pluginVersion": "0.2.3",
+  "title": "离线下载",
+  "description": "支持批量选集、同时下载数设置、网盘直链分段续传、并发 HLS 与授权 AES-128 离线播放。",
+  "requires": ["ui"],
+  "capabilities": ["video.download", "video.episodes", "video.files", "video.source-detection"],
+  "abis": ["arm64-v8a", "armeabi-v7a"]
+}

@@ -1,0 +1,8 @@
+// Optional init script for app-mobile's JVM tests. Android framework logging is unavailable on the JVM.
+beforeProject { p ->
+    if (p.path == ':app-mobile') {
+        p.plugins.withId('com.android.application') {
+            p.android.testOptions.unitTests.returnDefaultValues = true
+        }
+    }
+}
